@@ -1,9 +1,10 @@
 {
-  "name": "git-cli",
+  "name": "github-activity-cli",
   "version": "1.0.0",
-  "description": "A simple github activity checker CLI",
+  "type": "module",
+  "description": "A simple github activity CLI",
   "main": "cli.js",
   "bin": {
-    "git-cli": "./cli.js"
+    "github-activity": "./cli.js"
   }
 }
